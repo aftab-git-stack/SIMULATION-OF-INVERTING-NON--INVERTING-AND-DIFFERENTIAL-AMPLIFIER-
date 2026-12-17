@@ -1,4 +1,4 @@
-# [SIMULATION-OF-INVERTING-NON--INVERTING-AND-DIFFERENTIAL-AMPLIFIER-](https://github.com/aftab-git-stack/SIMULATION-OF-INVERTING-NON--INVERTING-AND-DIFFERENTIAL-AMPLIFIER-/tree/main)
+# SIMULATION-OF-INVERTING-NON--INVERTING-AND-DIFFERENTIAL-AMPLIFIER-
 
 ## AIM:
 To design and simulate the following amplifier circuits using LT-Spice:
@@ -24,16 +24,19 @@ LT-Spice
 ## SIMULATION OUTPUT:
 
 ### INVERTING AMPLIFIER
+<img width="1305" height="947" alt="Screenshot_20261217-104435_YouTube~2" src="https://github.com/user-attachments/assets/3c1c0277-81dc-423c-90a2-06bee368513a" />
 
-![Inverting Amplifier Simulation](PASTE_INVERTING_AMPLIFIER_IMAGE_URL_HERE)
+<img width="2096" height="958" alt="Screenshot_20261217-104545_YouTube~2" src="https://github.com/user-attachments/assets/5da71210-22b1-4689-a11a-27aa2e9ccba3" />
+
+
 
 ### NON-INVERTING AMPLIFIER
 
-![Non-Inverting Amplifier Simulation](PASTE_NON_INVERTING_AMPLIFIER_IMAGE_URL_HERE)
+<img width="2277" height="1059" alt="Screenshot_20261217-105129_YouTube~2" src="https://github.com/user-attachments/assets/eeac31d6-a099-4498-89f2-93e0cf1505c5" />
 
 ### DIFFERENTIAL AMPLIFIER
 
-![Differential Amplifier Simulation](PASTE_DIFFERENTIAL_AMPLIFIER_IMAGE_URL_HERE)
+<img width="2253" height="1220" alt="Screenshot_20261217-105442_YouTube~2" src="https://github.com/user-attachments/assets/e5ab5873-fde5-4d1f-b26b-d1577ad4d9e7" />
 
 ## RESULT:
 
